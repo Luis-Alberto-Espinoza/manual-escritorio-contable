@@ -113,12 +113,15 @@
         <p>Arriba está la barra con los botones de siempre: <strong>AFIP ▾</strong> y
             <strong>ATM ▾</strong> (despliegan sus trámites), <strong>Clientes</strong>,
             <strong>PDF</strong>, <strong>Plantillas Excel</strong>,
-            <strong>Historial</strong> y, a la derecha, <strong>📁</strong> (la
-            <a href="#instalacion">carpeta de datos</a>) y <strong>⟳ Recargar</strong>.</p>
+            <strong>Historial</strong> y, a la derecha, el <strong>libro abierto</strong>
+            (<strong>Manual de uso</strong>: abre este manual en el navegador; hace falta
+            internet), <strong>📁</strong> (la <a href="#instalacion">carpeta de datos</a>)
+            y <strong>⟳ Recargar</strong>.</p>
         <p>En el centro está el buscador <strong>¿Qué querés hacer?</strong>. Escribí lo
             que buscás y te ofrece:</p>
         <ul>
-            <li><strong>Servicios</strong>: por ejemplo "ddjj", "iva" o "factura".</li>
+            <li><strong>Servicios</strong>: por ejemplo "ddjj", "iva" o "factura". Con
+                "manual" o "ayuda" aparece este manual.</li>
             <li><strong>Clientes</strong>, por nombre o CUIT (desde 2 letras). Cada uno
                 trae sus botones <strong>🚀 Sesión AFIP</strong>, <strong>🚀 Sesión
                 ATM</strong> y <strong>✏️ Editar</strong>.</li>
@@ -129,18 +132,19 @@
             <figcaption>El buscador de la pantalla de inicio: escribiendo "cliente"
                 aparece el servicio <strong>Clientes</strong>.</figcaption>
         </figure>
-        <p>La aplicación arranca en una ventana chica, donde el botón
-            <strong>Recargar</strong> queda cortado a la derecha.</p>
+        <p>La aplicación arranca en una ventana chica. Ahí el botón
+            <strong>Recargar</strong> se ve sin el texto, solo con la flecha
+            <strong>⟳</strong>.</p>
         <figure>
             <img src="capturas/app/inicio_ventana_chica.png"
-                 alt="Pantalla de inicio en la ventana chica: la barra de botones arriba, con Recargar cortado a la derecha, y el buscador vacío en el centro.">
-            <figcaption>Así arranca la aplicación: en la ventana chica el botón
-                <strong>Recargar</strong> no entra entero.</figcaption>
+                 alt="Pantalla de inicio en la ventana chica: la barra de botones arriba, a la derecha el libro, la carpeta y la flecha de Recargar, y el buscador vacío en el centro.">
+            <figcaption>Así arranca la aplicación: en la ventana chica,
+                <strong>Recargar</strong> es solo la flecha <strong>⟳</strong>.</figcaption>
         </figure>
-        <p>Agrandala o maximizala para verlo todo.</p>
+        <p>Si la agrandás o la maximizás, aparece también el texto.</p>
         <figure>
             <img src="capturas/app/inicio_maximizada.png"
-                 alt="Pantalla de inicio con la ventana maximizada: la barra completa con AFIP, ATM, Clientes, PDF, Plantillas Excel, Historial, el botón de la carpeta y Recargar, y el buscador vacío.">
+                 alt="Pantalla de inicio con la ventana maximizada: la barra completa con AFIP, ATM, Clientes, PDF, Plantillas Excel, Historial, el libro del manual, el botón de la carpeta y Recargar, y el buscador vacío.">
             <figcaption>Con la ventana maximizada se ve la barra completa.</figcaption>
         </figure>
         <div class="tip">Desde cualquier pantalla, <strong>Ctrl+K</strong> abre el mismo
@@ -167,6 +171,9 @@
             programa <em>portable</em>) y funciona <strong>solo en Windows</strong>. No
             tiene instalador: lo copiás a una carpeta de la compu o a un pendrive y lo
             abrís con doble clic.</p>
+        <p>Se descarga de la
+            <a href="https://github.com/Luis-Alberto-Espinoza/electron_puppeteer-arca/releases" target="_blank" rel="noopener">página
+            de descargas del programa</a>: bajá el <code>.exe</code> de la versión más nueva.</p>
         <p>Necesita <strong>Google Chrome</strong> o <strong>Microsoft Edge</strong> en la
             compu, porque los usa para entrar a AFIP y a ATM. Edge ya viene con Windows,
             así que casi siempre está. Si no encuentra ninguno, avisa:
@@ -217,8 +224,8 @@
             tus datos; normalmente dice <strong>Al lado del programa</strong>.</p>
         <figure>
             <img src="capturas/app/barra_carpeta_datos.png"
-                 alt="Barra de arriba de la aplicación con el mouse sobre el botón de la carpeta, que muestra el cartel Carpeta de datos.">
-            <figcaption>El botón 📁 de la barra de arriba, a la izquierda de
+                 alt="Parte derecha de la barra de arriba: el botón del libro, el de la carpeta, resaltado, y Recargar.">
+            <figcaption>El botón 📁 de la barra de arriba, entre el libro del manual y
                 <strong>Recargar</strong>.</figcaption>
         </figure>
         <ul>
@@ -1334,8 +1341,13 @@
          desde Excel, Declaración Jurada, DDJJ pendientes, DDJJ descargas, Portal IVA,
          Plan de Pagos, VEP, Tasa Cero, Tablas PDF, Plantillas Excel. -->
 
-    <footer class="pie">Manual de Escritorio Contable, por Luis Alberto Espinoza. Licencia
+    <footer class="pie">Manual de Escritorio Contable, por Luis Alberto Espinoza.
+        © 2026 Luis Alberto Espinoza.
+        Contacto: <a href="mailto:espinoza.luis.alberto1981@gmail.com">espinoza.luis.alberto1981@gmail.com</a>.
+        Licencia del manual:
         <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>.
+        El programa tiene licencia <span style="white-space: nowrap">GPL-3.0</span>.
+        No es un programa oficial de ARCA (ex AFIP) ni de ATM.
         El logo y las páginas de ATM pertenecen a sus dueños.
         <a class="pie-github" href="https://github.com/Luis-Alberto-Espinoza" target="_blank" rel="noopener">Visitá mi perfil en GitHub</a></footer>
 

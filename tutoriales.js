@@ -21,7 +21,7 @@ const TUTORIALES = [
                 img: 'capturas/app/inicio_ventana_chica.png',
                 alt: 'Pantalla de inicio de la aplicación con el menú de arriba.',
                 texto: 'En la pantalla de inicio, hacé clic en <strong>Clientes</strong>, en el menú de arriba.',
-                marcas: [{ x: 36.1, y: 6.6, w: 13, h: 9.5 }]
+                marcas: [{ x: 30.2, y: 5.5, w: 11.5, h: 9 }]
             },
             {
                 img: 'capturas/app/clientes_lista_vacia.png',
