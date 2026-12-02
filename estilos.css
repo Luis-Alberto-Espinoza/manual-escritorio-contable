@@ -14,6 +14,8 @@
     --tip-fondo: #1d3331;
     --imp-borde: #e6a23c;        /* tip importante: ámbar */
     --imp-fondo: #3a2e1a;
+    --servicio-afip: #7eb0ff;    /* nombres de servicios AFIP (lista de la sección 1): azul */
+    --servicio-atm: #e09cf5;     /* nombres de servicios ATM: violeta rosado (distinto del link) */
     color-scheme: dark;
 }
 
@@ -77,7 +79,7 @@ html { scroll-padding-top: 1.5rem; scroll-behavior: smooth; }
     cursor: pointer;
 }
 .btn-indice { left: .8rem; }
-.btn-tips { right: .8rem; }
+.btn-tips { right: 1.6rem; }   /* más lejos que el ☰ (.8rem): a la derecha está la barra de scroll */
 .btn-indice:hover, .btn-tips:hover { border-color: var(--violeta); }
 
 /* Pantalla grande: columnas que se esconden con su botón (el texto no se mueve). */
@@ -110,6 +112,11 @@ h2 {
 h3 { margin-top: 2rem; }
 
 a { color: var(--violeta); }
+
+/* Lista "Todo lo que hace la aplicación": solo el nombre del servicio va de color.
+   Con link (tiene sección en el manual) = mismo color, subrayado. */
+.servicios-afip > li > strong, .servicios-afip > li > a { color: var(--servicio-afip); }
+.servicios-atm > li > strong, .servicios-atm > li > a { color: var(--servicio-atm); }
 
 .bajada { color: var(--gris); font-size: 1.05rem; }
 
@@ -328,7 +335,7 @@ code {
 .tutoriales {
     position: fixed;
     top: .6rem;
-    right: 7rem;          /* a la izquierda del botón 💡 Tips */
+    right: 7.35rem;       /* a la izquierda del 💡 Tips (1.6rem + su ancho ~5.1rem + .6rem, igual que ☰ → Buscar) */
     z-index: 20;
 }
 .btn-tutoriales {
@@ -491,6 +498,7 @@ body.con-visor { overflow: hidden; }
         --violeta: #5b3a8c; --violeta-claro: #efe9f7; --texto: #222; --gris: #555;
         --borde: #ccc; --fondo: #fff; --fondo-contenido: #fff; --fondo-code: #f1f1f1;
         --tip-borde: #2a8a7d; --tip-fondo: #e8f5f3; --imp-borde: #c27c0e; --imp-fondo: #fdf3e2;
+        --servicio-afip: #1d4ed8; --servicio-atm: #86198f;
         color-scheme: light;
     }
     body { font-size: 12pt; }

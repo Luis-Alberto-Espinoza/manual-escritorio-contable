@@ -80,7 +80,7 @@
     <!-- ===================== PARTE 1 ===================== -->
 
     <section id="que-es"
-             data-claves="para qué sirve, qué hace, automatizar, robot, pantalla de inicio, menú, barra, qué querés hacer, buscador de la app, ctrl+k, atajo, sesión afip, sesión atm, por dónde empiezo">
+             data-claves="para qué sirve, qué hace, automatizar, robot, formulario, mostrar navegador, por dónde empiezo, lista de servicios, todo lo que hace, servicios, lanzador, abrir sesión, facturar, factura tipificada, nota de crédito, nota de débito, facturar desde excel, mercado pago, vep, volante de pago, cuenta tributaria, sct, deuda, planes de pago, mis facilidades, declaración jurada, ddjj, f5111, ddjj pendientes, ddjj descargas, acuse, rectificativa, portal iva, libro iva, libro ventas, libro compras, constancias, constancia de cumplimiento, inscripción iibb, tasa cero, ingresos brutos, retenciones, percepciones, sircar, sircreb, sirtac, sircupa, apremios">
         <h2>1. ¿Qué es y qué problema resuelve?</h2>
         <p><strong>El problema:</strong> en un estudio con muchos clientes se pasan
             horas entrando a AFIP y a ATM con una clave, después con otra, para hacer
@@ -90,9 +90,12 @@
         <h3>Las dos mitades de la aplicación</h3>
         <ol>
             <li><strong>Trámites automáticos en AFIP y ATM.</strong> Elegís uno o muchos
-                clientes y el trámite. La aplicación abre el navegador, entra con la clave
-                de cada cliente, hace el trámite y guarda lo que baja en una carpeta por
-                cliente. Por ejemplo: facturar, generar un VEP, bajar los datos
+                clientes y el trámite, y completás <strong>un solo formulario</strong> con
+                los datos que pide ese trámite. Elegís si querés ver el navegador o no
+                (<strong>Mostrar navegador</strong>) y la aplicación hace el resto: abre el
+                navegador, entra con la clave de cada cliente, <strong>completa uno por uno
+                todos los formularios de la página</strong> hasta terminar el trámite y
+                guarda lo que baja en una carpeta por cliente. Por ejemplo: facturar, generar un VEP, bajar los datos
                 registrales o las declaraciones juradas, y en ATM las constancias o los
                 apremios.</li>
             <li><strong>Herramientas de oficina.</strong> No entran a ninguna página ni
@@ -100,14 +103,139 @@
                 bancarios y de formularios de AFIP y ATM en PDF</a> y <a href="#plantillas-excel">Plantillas Excel</a>.</li>
         </ol>
 
+        <h3>Todo lo que hace la aplicación</h3>
+        <p>Esta es la lista completa de servicios o trámites que resuelve de manera
+            programática. Los que tienen enlace están explicados más abajo en este
+            manual.</p>
+        <p><strong>En AFIP (menú AFIP ▾):</strong></p>
+        <ul class="servicios-afip">
+            <li><strong>Abrir sesión AFIP</strong> (Lanzador): elegís un cliente y se abre
+                el navegador ya adentro de AFIP con su clave, para que sigas vos a mano.</li>
+            <li><strong>Facturar</strong>: muchas facturas de un cliente de una vez.
+                Repartís un total del mes en una factura por día, o pegás fechas y montos
+                desde Excel.</li>
+            <li><strong>Facturar tipificada</strong>: facturas con datos propios cada una
+                (receptor, fecha, detalle). También notas de crédito y de débito sobre
+                facturas que salen del Excel de Consulta de comprobantes.</li>
+            <li><strong>Facturar desde Excel</strong>: bajás el modelo, cargás una fila por
+                factura con sus renglones y la aplicación las emite.</li>
+            <li><strong>Facturar Mercado Pago</strong>: factura a partir del resumen de
+                cuenta de Mercado Pago.</li>
+            <li><strong>Generar VEP</strong> (autónomos y monotributo): genera el VEP de
+                cada cliente con el medio de pago que elijas. También consulta la deuda y
+                la baja en Excel.</li>
+            <li><strong>Cuenta Tributaria</strong>: consulta la deuda en el Sistema de
+                Cuentas Tributarias, baja el reporte y genera el VEP de las filas que
+                elijas.</li>
+            <li><a href="#consulta-comprobantes"><strong>Consulta de comprobantes</strong></a>:
+                los comprobantes emitidos en un rango de fechas, en un Excel.</li>
+            <li><strong>Planes de Pago</strong>: baja los planes de pago vigentes y, si
+                querés, también los caducos o cancelados.</li>
+            <li><strong>Declaración Jurada</strong>: carga una declaración jurada en Mis
+                Aplicaciones Web desde un Excel de liquidación (por ejemplo, el F.5111 de
+                ATM). También recupera, muestra el estado o borra una que ya esté
+                cargada.</li>
+            <li><strong>DDJJ pendientes</strong>: las declaraciones juradas que faltan
+                presentar, en un Excel (y el PDF de AFIP, si hay pendientes).</li>
+            <li><strong>DDJJ descargas</strong>: baja el PDF y el acuse de las
+                declaraciones juradas presentadas (también las rectificativas) en un rango
+                de períodos.</li>
+            <li><strong>Portal IVA</strong>: carga el Libro Ventas y el Libro Compras en la
+                declaración del período, desde ARCA o desde los archivos txt del cliente.
+                Deja el borrador cargado: no presenta nada.</li>
+            <li><a href="#datos-registrales"><strong>Datos registrales</strong></a>: el PDF
+                del Sistema Registral de cada cliente.</li>
+        </ul>
+        <p><strong>En ATM (menú ATM ▾):</strong></p>
+        <ul class="servicios-atm">
+            <li><strong>Abrir sesión ATM</strong> (Lanzador): igual que en AFIP, se abre el
+                navegador ya adentro de ATM con la clave del cliente.</li>
+            <li><strong>Constancias</strong>: baja en PDF la constancia de cumplimiento, la
+                de deuda o la de inscripción en Ingresos Brutos.</li>
+            <li><strong>Planes de Pago</strong>: baja los planes de pago de Ingresos Brutos
+                y de los otros impuestos que elijas; si querés, también los no
+                vigentes.</li>
+            <li><strong>Tasa Cero</strong>: pide la Tasa Cero de Ingresos Brutos del
+                período y baja el comprobante (o el del rechazo, si ATM la rechaza).</li>
+            <li><strong>Retenciones</strong>: baja las retenciones y percepciones de
+                Ingresos Brutos (SIRCAR, SIRCREB, SIRTAC, SIRCUPA) de un mes o de varios
+                meses seguidos.</li>
+            <li><a href="#apremios"><strong>Apremios</strong></a>: consulta si cada cliente
+                tiene apremios (juicios de cobro) y cuánto debe, y lo deja en un Excel.</li>
+        </ul>
+        <p><strong>Sin claves (botones de la barra):</strong></p>
+        <ul>
+            <li><a href="#primer-cliente"><strong>Clientes</strong></a>: cargar, probar y
+                <a href="#organizar">organizar</a> la cartera.</li>
+            <li><a href="#pdf-excel"><strong>PDF</strong></a>: saca a Excel las tablas de
+                resúmenes bancarios y de formularios de AFIP y ATM.</li>
+            <li><a href="#plantillas-excel"><strong>Plantillas Excel</strong></a>: hace solo el
+                trabajo de siempre sobre el Excel que te manda un cliente, como sacar los
+                totales.</li>
+            <li><a href="#problemas"><strong>Historial</strong></a>: qué hizo la aplicación,
+                con qué cliente y cómo le fue.</li>
+        </ul>
+        <div class="tip">Los servicios de facturación, Consulta de comprobantes y Mercado
+            Pago necesitan el cliente <a href="#analizar">analizado</a> antes.</div>
+
         <h3>Qué hace sola y qué hacés vos</h3>
         <ul>
-            <li><strong>La aplicación:</strong> entra a la página, completa los
-                formularios, pasa de un cliente al siguiente y descarga los archivos.</li>
             <li><strong>Vos:</strong> cargás los clientes y sus claves, elegís a quién y
-                qué hacerle, revisás los resultados y resolvés lo que la página pide a una
-                persona, como el captcha.</li>
+                qué trámite, <strong>completás una sola vez el formulario de la
+                aplicación</strong>, revisás los resultados y resolvés lo que la página
+                pide a una persona, como el captcha.</li>
+            <li><strong>La aplicación:</strong> entra a la página por cada cliente y
+                <strong>completa todos los formularios, uno por uno</strong>, como lo
+                harías vos a mano. Después pasa al cliente siguiente y descarga los
+                archivos.</li>
         </ul>
+
+        <h3>Por dónde empezar</h3>
+        <ol>
+            <li>Bajá el programa, abrilo y fijate dónde quedan tus datos
+                (<a href="#instalacion">sección 2</a>).</li>
+            <li>Cargá un cliente (<a href="#primer-cliente">sección 3</a>) o muchos
+                (<a href="#carga-masiva">sección 6</a>).</li>
+            <li>Probá su clave (<a href="#validar">sección 4</a>).</li>
+            <li>Hacé tu primer trámite, sin riesgo: <a href="#datos-registrales">Datos
+                registrales</a> (sección 5).</li>
+        </ol>
+    </section>
+
+    <section id="instalacion"
+             data-claves="pantalla de inicio, menú, barra, botones, qué querés hacer, buscador de la app, ctrl+k, atajo, sesión afip, sesión atm, instalar, instalación, descargar, portable, exe, windows, pendrive, chrome, edge, navegador, windows protegió su pc, smartscreen, ejecutar de todas formas, zip, descomprimir, extraer, source code, carpeta, carpeta de datos, gestor_afip_atm_datos, descargas, dónde se guarda, dónde quedan los archivos, logs, cambiar carpeta, actualizar, versión nueva, qué versión tengo, acerca de, respaldo, backup, copia de seguridad">
+        <h2>2. Instalación y dónde quedan tus datos</h2>
+
+        <h3>No se instala</h3>
+        <p>La aplicación viene en un archivo <strong><code>.zip</code></strong> y funciona
+            <strong>solo en Windows</strong>. No tiene instalador:</p>
+        <ol>
+            <li>Bajá el <code>.zip</code> de la versión más nueva desde la
+                <a href="https://github.com/Luis-Alberto-Espinoza/electron_puppeteer-arca/releases" target="_blank" rel="noopener">página
+                de descargas del programa</a>. No bajes los que dicen <strong>Source
+                code</strong>: son el código, no el programa.</li>
+            <li>Descomprimilo (clic derecho → <strong>Extraer todo…</strong>) en una
+                carpeta de la compu o en un pendrive.</li>
+            <li>Adentro de esa carpeta, abrí <strong><code>Escritorio
+                Contable.exe</code></strong> con doble clic.</li>
+        </ol>
+        <p>Dejá todos los archivos de la carpeta juntos: el <code>.exe</code> solo no
+            funciona. Si lo querés en otro lado, mové o copiá la carpeta entera.</p>
+        <p>Necesita <strong>Google Chrome</strong> o <strong>Microsoft Edge</strong> en la
+            compu, porque los usa para entrar a AFIP y a ATM. Edge ya viene con Windows,
+            así que casi siempre está. Si no encuentra ninguno, avisa:
+            <strong>"Instala Google Chrome o Microsoft Edge para usar esta
+            aplicación."</strong></p>
+
+        <h3>La primera vez: "Windows protegió su PC"</h3>
+        <p>La primera vez que lo abrís, Windows puede mostrar un cartel azul que dice
+            <strong>Windows protegió su PC</strong>. Aparece con los programas que no
+            tienen firma digital de una empresa; no quiere decir que tenga un virus.</p>
+        <ol>
+            <li>Hacé clic en <strong>Más información</strong>.</li>
+            <li>Aparece el botón <strong>Ejecutar de todas formas</strong>: hacé clic.</li>
+        </ol>
+        <p>Desde ahí el programa abre normalmente.</p>
 
         <h3>La pantalla de inicio</h3>
         <p>Arriba está la barra con los botones de siempre: <strong>AFIP ▾</strong> y
@@ -115,7 +243,9 @@
             <strong>PDF</strong>, <strong>Plantillas Excel</strong>,
             <strong>Historial</strong> y, a la derecha, el <strong>libro abierto</strong>
             (<strong>Manual de uso</strong>: abre este manual en el navegador; hace falta
-            internet), <strong>📁</strong> (la <a href="#instalacion">carpeta de datos</a>)
+            internet), la <strong>ⓘ</strong> (<strong>Acerca de</strong>: la versión del
+            programa y dónde bajar la nueva), <strong>📁</strong> (la
+            <a href="#instalacion">carpeta de datos</a>)
             y <strong>⟳ Recargar</strong>.</p>
         <p>En el centro está el buscador <strong>¿Qué querés hacer?</strong>. Escribí lo
             que buscás y te ofrece:</p>
@@ -137,65 +267,24 @@
             <strong>⟳</strong>.</p>
         <figure>
             <img src="capturas/app/inicio_ventana_chica.png"
-                 alt="Pantalla de inicio en la ventana chica: la barra de botones arriba, a la derecha el libro, la carpeta y la flecha de Recargar, y el buscador vacío en el centro.">
+                 alt="Pantalla de inicio en la ventana chica: la barra de botones arriba, a la derecha el libro, la i de Acerca de, la carpeta y la flecha de Recargar, y el buscador vacío en el centro.">
             <figcaption>Así arranca la aplicación: en la ventana chica,
                 <strong>Recargar</strong> es solo la flecha <strong>⟳</strong>.</figcaption>
         </figure>
         <p>Si la agrandás o la maximizás, aparece también el texto.</p>
         <figure>
             <img src="capturas/app/inicio_maximizada.png"
-                 alt="Pantalla de inicio con la ventana maximizada: la barra completa con AFIP, ATM, Clientes, PDF, Plantillas Excel, Historial, el libro del manual, el botón de la carpeta y Recargar, y el buscador vacío.">
+                 alt="Pantalla de inicio con la ventana maximizada: la barra completa con AFIP, ATM, Clientes, PDF, Plantillas Excel, Historial, el libro del manual, la i de Acerca de, el botón de la carpeta y Recargar, y el buscador vacío.">
             <figcaption>Con la ventana maximizada se ve la barra completa.</figcaption>
         </figure>
         <div class="tip">Desde cualquier pantalla, <strong>Ctrl+K</strong> abre el mismo
             buscador en una ventanita. Ctrl+K de nuevo o Esc la cierran. Es la forma más
             rápida de saltar a un trámite o a un cliente.</div>
 
-        <h3>Por dónde empezar</h3>
-        <ol>
-            <li>Leé dónde quedan tus datos (<a href="#instalacion">sección 2</a>).</li>
-            <li>Cargá un cliente (<a href="#primer-cliente">sección 3</a>) o muchos
-                (<a href="#carga-masiva">sección 6</a>).</li>
-            <li>Probá su clave (<a href="#validar">sección 4</a>).</li>
-            <li>Hacé tu primer trámite, sin riesgo: <a href="#datos-registrales">Datos
-                registrales</a> (sección 5).</li>
-        </ol>
-    </section>
-
-    <section id="instalacion"
-             data-claves="instalar, instalación, descargar, portable, exe, windows, pendrive, chrome, edge, navegador, windows protegió su pc, smartscreen, ejecutar de todas formas, tarda en abrir, lento, carpeta, carpeta de datos, gestor_afip_atm_datos, descargas, dónde se guarda, dónde quedan los archivos, logs, cambiar carpeta, actualizar, versión nueva, respaldo, backup, copia de seguridad">
-        <h2>2. Instalación y dónde quedan tus datos</h2>
-
-        <h3>No se instala</h3>
-        <p>La aplicación es un <strong>solo archivo <code>.exe</code></strong> (un
-            programa <em>portable</em>) y funciona <strong>solo en Windows</strong>. No
-            tiene instalador: lo copiás a una carpeta de la compu o a un pendrive y lo
-            abrís con doble clic.</p>
-        <p>Se descarga de la
-            <a href="https://github.com/Luis-Alberto-Espinoza/electron_puppeteer-arca/releases" target="_blank" rel="noopener">página
-            de descargas del programa</a>: bajá el <code>.exe</code> de la versión más nueva.</p>
-        <p>Necesita <strong>Google Chrome</strong> o <strong>Microsoft Edge</strong> en la
-            compu, porque los usa para entrar a AFIP y a ATM. Edge ya viene con Windows,
-            así que casi siempre está. Si no encuentra ninguno, avisa:
-            <strong>"Instala Google Chrome o Microsoft Edge para usar esta
-            aplicación."</strong></p>
-
-        <h3>La primera vez: "Windows protegió su PC"</h3>
-        <p>La primera vez que lo abrís, Windows puede mostrar un cartel azul que dice
-            <strong>Windows protegió su PC</strong>. Aparece con los programas que no
-            tienen firma digital de una empresa; no quiere decir que tenga un virus.</p>
-        <ol>
-            <li>Hacé clic en <strong>Más información</strong>.</li>
-            <li>Aparece el botón <strong>Ejecutar de todas formas</strong>: hacé clic.</li>
-        </ol>
-        <p>Desde ahí el programa abre normalmente.</p>
-        <div class="tip">El programa tarda unos segundos en abrir, aunque esté en el
-            disco de la compu y no en un pendrive. Es normal: cada vez que arranca se
-            prepara solo. No hagas doble clic de nuevo; esperá.</div>
-
         <h3>Tus datos: la carpeta <code>gestor_afip_atm_datos</code></h3>
         <p>La primera vez que abrís el programa, se crea sola una carpeta
-            <code>gestor_afip_atm_datos</code> <strong>al lado del <code>.exe</code></strong>.
+            <code>gestor_afip_atm_datos</code> <strong>adentro de la carpeta del programa</strong>,
+            al lado del <code>.exe</code>.
             Ahí se guarda todo lo que cargás: los clientes con sus claves, los estudios,
             el historial y los registros de lo que hizo el programa (<em>logs</em>).</p>
         <p>Si tenés el programa en un pendrive, los datos viajan con él: lo enchufás en
@@ -224,8 +313,8 @@
             tus datos; normalmente dice <strong>Al lado del programa</strong>.</p>
         <figure>
             <img src="capturas/app/barra_carpeta_datos.png"
-                 alt="Parte derecha de la barra de arriba: el botón del libro, el de la carpeta, resaltado, y Recargar.">
-            <figcaption>El botón 📁 de la barra de arriba, entre el libro del manual y
+                 alt="Parte derecha de la barra de arriba: el botón del libro, la i de Acerca de, el de la carpeta, resaltado, y Recargar.">
+            <figcaption>El botón 📁 de la barra de arriba, entre la <strong>ⓘ</strong> y
                 <strong>Recargar</strong>.</figcaption>
         </figure>
         <ul>
@@ -253,9 +342,14 @@
             <li>Exportar los clientes a Excel con <strong>⬆️ Exportar a Excel</strong>
                 (<a href="#organizar">sección 8</a>).</li>
         </ul>
-        <div class="tip">¿Salió una versión nueva del programa? Reemplazá solo el
-            <code>.exe</code> y dejá la carpeta <code>gestor_afip_atm_datos</code> donde
-            está, al lado. El programa nuevo la encuentra y sigue con tus clientes.</div>
+        <div class="tip">¿Salió una versión nueva del programa? Descomprimí el
+            <code>.zip</code> nuevo y copiale adentro la carpeta
+            <code>gestor_afip_atm_datos</code> de la versión vieja, al lado del
+            <code>.exe</code>. El programa nuevo la encuentra y sigue con tus clientes.
+            Para saber qué versión tenés, abrí <strong>Acerca de</strong> (el botón
+            <strong>ⓘ</strong> de la barra de arriba, o escribí "versión" en el buscador):
+            ahí dice la <strong>Versión</strong> y tiene el enlace a
+            <strong>Versiones publicadas en GitHub</strong>, para bajar la nueva.</div>
     </section>
 
     <section id="primer-cliente"
@@ -1306,7 +1400,7 @@
         <p>La aplicación usa el Chrome o el Edge de la compu. Si no encuentra ninguno,
             aparece <strong>"Instala Google Chrome o Microsoft Edge para usar esta
             aplicación."</strong> Instalá uno de los dos y volvé a probar.</p>
-        <p>Si lo que no abre (o tarda) es la aplicación misma, mirá la
+        <p>Si lo que no abre es la aplicación misma, mirá la
             <a href="#instalacion">sección 2</a>.</p>
 
         <h3>Dónde ver qué pasó</h3>
