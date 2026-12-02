@@ -1,10 +1,12 @@
 # Manual de Escritorio Contable
 
+### 📖 [Abrir el manual](https://luis-alberto-espinoza.github.io/manual-escritorio-contable/)
+
+> Así se ve como página. Los archivos de abajo, en GitHub, se ven como código.
+
 Manual de uso de **Escritorio Contable**, una aplicación de escritorio para Windows que
 automatiza trámites en ARCA (ex AFIP) y ATM Mendoza, y suma herramientas de oficina, como
 sacar a Excel las tablas de resúmenes bancarios en PDF.
-
-### 📖 [Leer el manual](https://luis-alberto-espinoza.github.io/manual-escritorio-contable/)
 
 ![Pantalla de inicio de Escritorio Contable, con la barra de botones y el buscador](capturas/app/inicio_maximizada.png)
 
@@ -21,7 +23,8 @@ Operarios contables, que trabajan con muchos clientes, y monotributistas.
 
 ## Cómo está hecho
 
-HTML, CSS y JavaScript, sin librerías. Se abre con doble clic en `index.html`.
+HTML, CSS y JavaScript, sin librerías. Para verlo, usá el link **📖 Abrir el manual** de arriba.
+Si bajaste el repositorio a tu compu, también se abre con doble clic en `index.html`.
 
 ## Aclaraciones
 
