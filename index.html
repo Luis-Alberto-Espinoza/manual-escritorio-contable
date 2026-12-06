@@ -203,17 +203,16 @@
     </section>
 
     <section id="instalacion"
-             data-claves="pantalla de inicio, menú, barra, botones, qué querés hacer, buscador de la app, ctrl+k, atajo, sesión afip, sesión atm, instalar, instalación, descargar, portable, exe, windows, pendrive, chrome, edge, navegador, windows protegió su pc, smartscreen, ejecutar de todas formas, zip, descomprimir, extraer, source code, carpeta, carpeta de datos, gestor_afip_atm_datos, descargas, dónde se guarda, dónde quedan los archivos, logs, cambiar carpeta, actualizar, versión nueva, qué versión tengo, acerca de, respaldo, backup, copia de seguridad">
+             data-claves="pantalla de inicio, menú, barra, botones, qué querés hacer, buscador de la app, ctrl+k, atajo, sesión afip, sesión atm, instalar, instalación, descargar, portable, exe, windows, pendrive, chrome, edge, navegador, windows protegió su pc, smartscreen, ejecutar de todas formas, zip, descomprimir, extraer, carpeta, carpeta de datos, gestor_afip_atm_datos, descargas, dónde se guarda, dónde quedan los archivos, logs, cambiar carpeta, actualizar, versión nueva, qué versión tengo, acerca de, actualización, descargar versión nueva, estás al día, abrir carpeta, abrir la versión nueva, ubicación, carpeta afip, carpeta atm, respaldo, backup, copia de seguridad">
         <h2>2. Instalación y dónde quedan tus datos</h2>
 
         <h3>No se instala</h3>
         <p>La aplicación viene en un archivo <strong><code>.zip</code></strong> y funciona
             <strong>solo en Windows</strong>. No tiene instalador:</p>
         <ol>
-            <li>Bajá el <code>.zip</code> de la versión más nueva desde la
-                <a href="https://github.com/Luis-Alberto-Espinoza/electron_puppeteer-arca/releases" target="_blank" rel="noopener">página
-                de descargas del programa</a>. No bajes los que dicen <strong>Source
-                code</strong>: son el código, no el programa.</li>
+            <li>Bajá el <code>.zip</code> de la versión más nueva desde
+                <a href="https://github.com/Luis-Alberto-Espinoza/Escritorio_Contable/releases/latest/download/EscritorioContable-Windows.zip" target="_blank" rel="noopener">este
+                link de descarga</a>.</li>
             <li>Descomprimilo (clic derecho → <strong>Extraer todo…</strong>) en una
                 carpeta de la compu o en un pendrive.</li>
             <li>Adentro de esa carpeta, abrí <strong><code>Escritorio
@@ -244,7 +243,8 @@
             <strong>Historial</strong> y, a la derecha, el <strong>libro abierto</strong>
             (<strong>Manual de uso</strong>: abre este manual en el navegador; hace falta
             internet), la <strong>ⓘ</strong> (<strong>Acerca de</strong>: la versión del
-            programa y dónde bajar la nueva), <strong>📁</strong> (la
+            programa y dónde está, el contacto, el link a este manual, y te avisa si hay
+            una versión nueva para bajarla), <strong>📁</strong> (la
             <a href="#instalacion">carpeta de datos</a>)
             y <strong>⟳ Recargar</strong>.</p>
         <p>En el centro está el buscador <strong>¿Qué querés hacer?</strong>. Escribí lo
@@ -254,7 +254,9 @@
                 "manual" o "ayuda" aparece este manual.</li>
             <li><strong>Clientes</strong>, por nombre o CUIT (desde 2 letras). Cada uno
                 trae sus botones <strong>🚀 Sesión AFIP</strong>, <strong>🚀 Sesión
-                ATM</strong> y <strong>✏️ Editar</strong>.</li>
+                ATM</strong>, <strong>✏️ Editar</strong>, <strong>📁 Carpeta AFIP</strong> y
+                <strong>📁 Carpeta ATM</strong> (abren la carpeta con lo que bajó para ese
+                cliente; si todavía no bajó nada, avisa que no tiene archivos).</li>
         </ul>
         <figure>
             <img src="capturas/app/inicio_buscador.png"
@@ -283,8 +285,11 @@
 
         <h3>Tus datos: la carpeta <code>gestor_afip_atm_datos</code></h3>
         <p>La primera vez que abrís el programa, se crea sola una carpeta
-            <code>gestor_afip_atm_datos</code> <strong>adentro de la carpeta del programa</strong>,
-            al lado del <code>.exe</code>.
+            <code>gestor_afip_atm_datos</code> <strong>al lado de la carpeta del programa</strong>
+            (no adentro). Por ejemplo, si descomprimiste el programa en
+            <code>D:\Contable\EscritorioContable</code>, los datos quedan en
+            <code>D:\Contable\gestor_afip_atm_datos</code>. Así, cada versión nueva que
+            descomprimas en el mismo lugar los encuentra sola.
             Ahí se guarda todo lo que cargás: los clientes con sus claves, los estudios,
             el historial y los registros de lo que hizo el programa (<em>logs</em>).</p>
         <p>Si tenés el programa en un pendrive, los datos viajan con él: lo enchufás en
@@ -342,14 +347,22 @@
             <li>Exportar los clientes a Excel con <strong>⬆️ Exportar a Excel</strong>
                 (<a href="#organizar">sección 8</a>).</li>
         </ul>
-        <div class="tip">¿Salió una versión nueva del programa? Descomprimí el
-            <code>.zip</code> nuevo y copiale adentro la carpeta
-            <code>gestor_afip_atm_datos</code> de la versión vieja, al lado del
-            <code>.exe</code>. El programa nuevo la encuentra y sigue con tus clientes.
-            Para saber qué versión tenés, abrí <strong>Acerca de</strong> (el botón
-            <strong>ⓘ</strong> de la barra de arriba, o escribí "versión" en el buscador):
-            ahí dice la <strong>Versión</strong> y tiene el enlace a
-            <strong>Versiones publicadas en GitHub</strong>, para bajar la nueva.</div>
+        <div class="tip">¿Salió una versión nueva del programa? Abrí <strong>Acerca de</strong>
+            (el botón <strong>ⓘ</strong> de la barra de arriba, o escribí "versión" en el
+            buscador). En <strong>Actualización</strong> te dice <strong>"Estás al día."</strong>,
+            <strong>"Hay una versión nueva: vX."</strong> o <strong>"No se pudo revisar si hay
+            versión nueva."</strong> (por ejemplo, sin internet). Tocá el botón
+            (<strong>Descargar vX</strong>, <strong>Descargar de nuevo</strong> o
+            <strong>Descargar la última versión</strong>) y elegí dónde guardar
+            <code>EscritorioContable-Windows.zip</code>: te sugiere la carpeta de arriba del
+            programa y se acuerda de la última que elegiste. Mientras baja muestra el
+            porcentaje; si cerrás Acerca de, sigue bajando. Después lo descomprime solo en
+            una carpeta nueva (por ejemplo <code>EscritorioContable 4.0.9</code>) y
+            <strong>borra el <code>.zip</code> descargado</strong>, porque ya no hace falta. La
+            versión vieja no se toca. Al terminar aparecen <strong>Abrir la versión
+            nueva</strong> (cierra esta y abre la nueva; antes te pregunta) y
+            <strong>Abrir carpeta</strong>. Tus clientes los encuentra sola: no hay que
+            copiar nada. Si algo falla, te dice qué pasó.</div>
     </section>
 
     <section id="primer-cliente"

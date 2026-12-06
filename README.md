@@ -37,6 +37,6 @@ Si bajaste el repositorio a tu compu, también se abre con doble clic en `index.
 [Luis Alberto Espinoza](https://github.com/Luis-Alberto-Espinoza).
 © 2026 Luis Alberto Espinoza. Contacto: espinoza.luis.alberto1981@gmail.com.
 Licencia del manual: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
-El programa tiene licencia GPL-3.0; se descarga de
-[sus releases](https://github.com/Luis-Alberto-Espinoza/electron_puppeteer-arca/releases).
+El programa tiene licencia GPL-3.0; se descarga con
+[este link de descarga](https://github.com/Luis-Alberto-Espinoza/Escritorio_Contable/releases/latest/download/EscritorioContable-Windows.zip).
 El logo y las páginas de ATM pertenecen a sus dueños.
