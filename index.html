@@ -27,6 +27,19 @@
     </div>
 </div>
 
+<!-- Enlaces útiles: botón debajo de ☰ Índice, siempre a la vista; abre un cuadro con los links. -->
+<div class="enlaces">
+    <button type="button" class="btn-enlaces" id="btnEnlaces" aria-controls="listaEnlaces" aria-expanded="false">🔗 Descargar el programa y enlaces</button>
+    <div class="lista-enlaces" id="listaEnlaces" hidden>
+        <a href="https://github.com/Luis-Alberto-Espinoza/Escritorio_Contable/releases/latest/download/EscritorioContable-Windows.zip">⬇️ Descargar el programa
+            <span class="enlace-detalle">La última versión, para Windows (archivo .zip).</span></a>
+        <a href="https://github.com/Luis-Alberto-Espinoza/Escritorio_Contable" target="_blank" rel="noopener">💻 Ver el programa en GitHub
+            <span class="enlace-detalle">El código, las versiones y las novedades.</span></a>
+        <a href="https://github.com/Luis-Alberto-Espinoza" target="_blank" rel="noopener">👤 Ver mi perfil de GitHub
+            <span class="enlace-detalle">Luis Alberto Espinoza, autor del programa y del manual.</span></a>
+    </div>
+</div>
+
 <div class="layout">
 
 <aside class="lateral lateral-izq" id="lateralIzq">
@@ -38,7 +51,7 @@
             <li><a href="#instalacion">Instalación y dónde quedan tus datos</a></li>
             <li><a href="#primer-cliente">Cargar el primer cliente</a></li>
             <li><a href="#validar">Validar las credenciales</a></li>
-            <li><a href="#datos-registrales">Primer servicio: Datos registrales</a></li>
+            <li><a href="#datos-registrales">Primer servicio: Descargar Datos Registrales</a></li>
         </ol>
         <p>Parte 2. Para el operario: muchos clientes</p>
         <ol start="6">
@@ -48,7 +61,7 @@
         </ol>
         <p>Parte 3. Recorridos cortos opcionales</p>
         <ol start="9">
-            <li><a href="#consulta-comprobantes">Consulta de comprobantes emitidos</a></li>
+            <li><a href="#consulta-comprobantes">Consultar Comprobantes emitidos</a></li>
             <li><a href="#apremios">ATM: Apremios</a></li>
         </ol>
         <p>Parte 4. Herramientas de oficina (sin claves)</p>
@@ -111,39 +124,48 @@
         <ul class="servicios-afip">
             <li><strong>Abrir sesión AFIP</strong> (Lanzador): elegís un cliente y se abre
                 el navegador ya adentro de AFIP con su clave, para que sigas vos a mano.</li>
-            <li><strong>Facturar</strong>: muchas facturas de un cliente de una vez.
+            <li><strong>Facturar por período</strong>: muchas facturas de un cliente de una vez.
                 Repartís un total del mes en una factura por día, o pegás fechas y montos
                 desde Excel.</li>
-            <li><strong>Facturar tipificada</strong>: facturas con datos propios cada una
+            <li><strong>Facturar con datos del receptor</strong>: facturas con datos propios cada una
                 (receptor, fecha, detalle). También notas de crédito y de débito sobre
-                facturas que salen del Excel de Consulta de comprobantes.</li>
+                facturas que salen del Excel de Consultar Comprobantes emitidos.</li>
             <li><strong>Facturar desde Excel</strong>: bajás el modelo, cargás una fila por
-                factura con sus renglones y la aplicación las emite.</li>
-            <li><strong>Facturar Mercado Pago</strong>: factura a partir del resumen de
+                factura con sus renglones y la aplicación las emite. En el modelo, el
+                color del título dice qué columna es obligatoria.</li>
+            <li><strong>Facturar desde Mercado Pago</strong>: factura a partir del resumen de
                 cuenta de Mercado Pago.</li>
-            <li><strong>Generar VEP</strong> (autónomos y monotributo): genera el VEP de
+            <li><strong>Generar VEP desde CCMA</strong> (autónomos y monotributo): genera el VEP de
                 cada cliente con el medio de pago que elijas. También consulta la deuda y
                 la baja en Excel.</li>
-            <li><strong>Cuenta Tributaria</strong>: consulta la deuda en el Sistema de
+            <li><strong>Consultar Cuenta Tributaria (SCT)</strong>: consulta la deuda en el Sistema de
                 Cuentas Tributarias, baja el reporte y genera el VEP de las filas que
                 elijas.</li>
-            <li><a href="#consulta-comprobantes"><strong>Consulta de comprobantes</strong></a>:
+            <li><strong>Descargar VEP (Consulta de VEP)</strong>: baja el PDF de cada VEP del
+                cliente (pagados, pendientes o expirados) en un rango de períodos fiscales,
+                y un Excel resumen.</li>
+            <li><a href="#consulta-comprobantes"><strong>Consultar Comprobantes emitidos</strong></a>:
                 los comprobantes emitidos en un rango de fechas, en un Excel.</li>
-            <li><strong>Planes de Pago</strong>: baja los planes de pago vigentes y, si
+            <li><strong>Descargar Planes de Pago</strong>: baja los planes de pago vigentes y, si
                 querés, también los caducos o cancelados.</li>
-            <li><strong>Declaración Jurada</strong>: carga una declaración jurada en Mis
+            <li><strong>Cargar DDJJ de Ingresos Brutos</strong>: carga una declaración jurada en Mis
                 Aplicaciones Web desde un Excel de liquidación (por ejemplo, el F.5111 de
                 ATM). También recupera, muestra el estado o borra una que ya esté
                 cargada.</li>
-            <li><strong>DDJJ pendientes</strong>: las declaraciones juradas que faltan
+            <li><strong>Consultar DDJJ pendientes</strong>: las declaraciones juradas que faltan
                 presentar, en un Excel (y el PDF de AFIP, si hay pendientes).</li>
-            <li><strong>DDJJ descargas</strong>: baja el PDF y el acuse de las
+            <li><strong>Descargar DDJJ presentadas (cualquier formulario)</strong>: baja el PDF y el acuse de las
                 declaraciones juradas presentadas (también las rectificativas) en un rango
                 de períodos.</li>
-            <li><strong>Portal IVA</strong>: carga el Libro Ventas y el Libro Compras en la
+            <li><strong>Importar Libro IVA (Portal IVA)</strong>: carga el Libro Ventas y el Libro Compras en la
                 declaración del período, desde ARCA o desde los archivos txt del cliente.
                 Deja el borrador cargado: no presenta nada.</li>
-            <li><a href="#datos-registrales"><strong>Datos registrales</strong></a>: el PDF
+            <li><strong>Descargar Libro IVA y DDJJ de IVA (Portal IVA)</strong>: baja, de
+                cada presentación de un rango de períodos (también las rectificativas), el
+                acuse y la vista previa del Libro IVA y el acuse y el formulario de la
+                declaración jurada de IVA. Si querés, también un Excel del libro con los
+                comprobantes y el control de totales.</li>
+            <li><a href="#datos-registrales"><strong>Descargar Datos Registrales</strong></a>: el PDF
                 del Sistema Registral de cada cliente.</li>
         </ul>
         <p><strong>En ATM (menú ATM ▾):</strong></p>
@@ -163,7 +185,7 @@
             <li><a href="#apremios"><strong>Apremios</strong></a>: consulta si cada cliente
                 tiene apremios (juicios de cobro) y cuánto debe, y lo deja en un Excel.</li>
         </ul>
-        <p><strong>Sin claves (botones de la barra):</strong></p>
+        <p><strong>Otros servicios útiles:</strong></p>
         <ul>
             <li><a href="#primer-cliente"><strong>Clientes</strong></a>: cargar, probar y
                 <a href="#organizar">organizar</a> la cartera.</li>
@@ -175,8 +197,8 @@
             <li><a href="#problemas"><strong>Historial</strong></a>: qué hizo la aplicación,
                 con qué cliente y cómo le fue.</li>
         </ul>
-        <div class="tip">Los servicios de facturación, Consulta de comprobantes y Mercado
-            Pago necesitan el cliente <a href="#analizar">analizado</a> antes.</div>
+        <div class="tip">Los servicios de facturación y Consultar Comprobantes emitidos
+            necesitan el cliente <a href="#analizar">analizado</a> antes.</div>
 
         <h3>Qué hace sola y qué hacés vos</h3>
         <ul>
@@ -273,20 +295,14 @@
             <figcaption>Así arranca la aplicación: en la ventana chica,
                 <strong>Recargar</strong> es solo la flecha <strong>⟳</strong>.</figcaption>
         </figure>
-        <p>Si la agrandás o la maximizás, aparece también el texto.</p>
-        <figure>
-            <img src="capturas/app/inicio_maximizada.png"
-                 alt="Pantalla de inicio con la ventana maximizada: la barra completa con AFIP, ATM, Clientes, PDF, Plantillas Excel, Historial, el libro del manual, la i de Acerca de, el botón de la carpeta y Recargar, y el buscador vacío.">
-            <figcaption>Con la ventana maximizada se ve la barra completa.</figcaption>
-        </figure>
         <div class="tip">Desde cualquier pantalla, <strong>Ctrl+K</strong> abre el mismo
             buscador en una ventanita. Ctrl+K de nuevo o Esc la cierran. Es la forma más
             rápida de saltar a un trámite o a un cliente.</div>
 
         <h3>Tus datos: la carpeta <code>gestor_afip_atm_datos</code></h3>
         <p>La primera vez que abrís el programa, se crea sola una carpeta
-            <code>gestor_afip_atm_datos</code> <strong>al lado de la carpeta del programa</strong>
-            (no adentro). Por ejemplo, si descomprimiste el programa en
+            <code>gestor_afip_atm_datos</code> <strong>al lado de la carpeta del programa</strong>.
+            Por ejemplo, si descomprimiste el programa en
             <code>D:\Contable\EscritorioContable</code>, los datos quedan en
             <code>D:\Contable\gestor_afip_atm_datos</code>. Así, cada versión nueva que
             descomprimas en el mismo lugar los encuentra sola.
@@ -298,16 +314,20 @@
             clientes</strong>. No la borres (perdés todo) y cuidá el pendrive como
             cuidarías los papeles de los clientes.</div>
 
-        <h3>Tus archivos descargados: otra carpeta</h3>
+        <h3>Tus archivos descargados van en otra carpeta, para mayor comodidad</h3>
         <p>Los PDF y Excel que baja cada servicio <strong>no</strong> van a la carpeta de
             datos. Van a la carpeta <strong>Descargas</strong> de la compu donde estás
             trabajando, dentro de <code>gestor_afip_atm</code>, con una carpeta por
             cliente. Por ejemplo:</p>
         <p><code>Descargas\gestor_afip_atm\20123456789_Rivadavia_Bernardino\archivos_afip\</code></p>
+        <p>Ojo, que los nombres se parecen. En resumen, son <strong>dos carpetas
+            distintas</strong>:</p>
         <ul>
-            <li><code>gestor_afip_atm_datos</code> (al lado del programa): lo que
-                <strong>cargás vos</strong>. Es lo que hay que cuidar.</li>
-            <li><code>Descargas\gestor_afip_atm</code> (en la compu): lo que
+            <li><code>gestor_afip_atm_datos</code>, la carpeta de datos (al lado de la
+                carpeta del programa): lo que <strong>cargás vos</strong>, como los
+                clientes y sus claves. Es lo que hay que cuidar.</li>
+            <li><code>Descargas\gestor_afip_atm</code>, la de los archivos descargados
+                (en la compu): lo que
                 <strong>baja la aplicación</strong>. Si trabajás desde un pendrive, estos
                 archivos quedan en la compu, no en el pendrive.</li>
         </ul>
@@ -574,7 +594,7 @@
 
     <section id="datos-registrales"
              data-claves="constancia, inscripción, padrón, pdf, sistema registral, reflejo, datos registrados, descargar">
-        <h2>5. Primer servicio: Datos registrales</h2>
+        <h2>5. Primer servicio: Descargar Datos Registrales</h2>
 
         <p><strong>El problema:</strong> necesitás el PDF <strong>"Reflejo de datos
             registrados"</strong> de Sistema Registral de uno o varios clientes, sin
@@ -582,9 +602,9 @@
         <p>Es un buen servicio para empezar: <strong>solo lee</strong>, no presenta ni
             modifica nada en AFIP. Si algo sale mal, no hay nada que deshacer.</p>
 
-        <h3>Paso 1. Entrar a Datos registrales</h3>
+        <h3>Paso 1. Entrar a Descargar Datos Registrales</h3>
         <p>En el menú de arriba, abrí <strong>AFIP ▾</strong> y elegí
-            <strong>Datos registrales</strong>. También podés escribir "datos registrales"
+            <strong>Descargar Datos Registrales</strong>. También podés escribir "datos registrales"
             o "constancia" en el buscador de la pantalla de inicio.</p>
 
         <h3>Paso 2. Elegir los clientes</h3>
@@ -595,9 +615,9 @@
 
         <figure>
             <img src="capturas/app/datos_registrales_pantalla.png"
-                 alt="Pantalla Datos registrales con el buscador BUSCAR CLIENTES vacío, la lista CLIENTES que dice 101 de 209 y la casilla Mostrar no habilitados.">
-            <figcaption>Arriba el buscador; abajo, la lista para elegir. Los nombres y CUIT
-                de las capturas son inventados.</figcaption>
+                 alt="Pantalla Descargar Datos Registrales: el título, la explicación, el buscador BUSCAR CLIENTES vacío y debajo el comienzo de la lista CLIENTES, que dice 93 de 209, con la casilla Mostrar no habilitados.">
+            <figcaption>Arriba el buscador; abajo empieza la lista para elegir. Los nombres y
+                CUIT de las capturas son inventados.</figcaption>
         </figure>
         <p>La lista muestra solo los clientes que pueden entrar a AFIP: con su clave o
             con la de su representante. Para ver también los demás, tildá
@@ -613,14 +633,14 @@
         <h3>Paso 3. Descargar</h3>
         <ol>
             <li>Dejá tildado <strong>Mostrar navegador</strong>, así ves lo que hace.</li>
-            <li>Hacé clic en <strong>Descargar datos registrales</strong>.</li>
+            <li>Hacé clic en <strong>Descargar Datos Registrales</strong>.</li>
             <li>Aparece un aviso con la lista de clientes elegidos. Revisala y hacé clic
                 en <strong>Iniciar</strong>.</li>
         </ol>
 
         <figure>
             <img src="capturas/app/datos_registrales_elegidos.png"
-                 alt="Tabla SELECCIONADOS con cuatro clientes, cada uno con su botón para quitarlo, y debajo el interruptor Mostrar navegador prendido y el botón azul Descargar datos registrales.">
+                 alt="Tabla SELECCIONADOS con cuatro clientes, cada uno con su botón para quitarlo, y debajo el interruptor Mostrar navegador prendido y el botón azul Descargar Datos Registrales.">
             <figcaption>Los clientes elegidos, listos para descargar.</figcaption>
         </figure>
         <p>Mientras trabaja, el botón cambia a <strong>Cancelar</strong> (los primeros
@@ -799,9 +819,10 @@
 
         <h3>¿Hace falta analizar a todos?</h3>
         <p><strong>No.</strong> Analizar solo hace falta para los servicios que usan
-            puntos de venta: facturación, Factura Tipificada, Facturar desde Excel,
-            Consulta de comprobantes y Mercado Pago. Para el resto, como
-            <a href="#datos-registrales">Datos registrales</a>, alcanza con la clave.</p>
+            puntos de venta: Facturar por período, Facturar con datos del receptor,
+            Facturar desde Excel, Facturar desde Mercado Pago y Consultar Comprobantes
+            emitidos. Para el resto, como
+            <a href="#datos-registrales">Descargar Datos Registrales</a>, alcanza con la clave.</p>
         <div class="tip">Si tenés muchos clientes y no querés analizarlos a todos, no
             hace falta: analizá solo los que vas a facturar. Y si en una pantalla de
             facturación elegís a uno sin analizar, en su fila aparece el botón
@@ -957,8 +978,8 @@
     <!-- ===================== PARTE 3 ===================== -->
 
     <section id="consulta-comprobantes"
-             data-claves="facturas, facturado, facturación, emitidos, comprobantes en línea, ventas, cuánto facturó, recategorización, monotributo, punto de venta, pdv, tipo de comprobante, nota de crédito, suma total, excel">
-        <h2>9. Consulta de comprobantes emitidos</h2>
+             data-claves="facturas, facturado, facturación, emitidos, comprobantes en línea, ventas, cuánto facturó, recategorización, monotributo, punto de venta, pdv, tipo de comprobante, nota de crédito, suma total, excel, consultar">
+        <h2>9. Consultar Comprobantes emitidos</h2>
         <p><strong>El problema:</strong> querés saber cuánto facturó un cliente en un
             período (por ejemplo, para la recategorización del monotributo) y en AFIP
             tenés que entrar a "Comprobantes en línea" y abrir factura por factura.</p>
@@ -969,11 +990,13 @@
             puntos de venta traídos, ver <a href="#analizar">sección 7</a>). Si no tiene
             facturación habilitada, aparece <strong>"⚠️ Esta empresa no tiene facturación
             habilitada en AFIP…"</strong>: no tiene comprobantes para consultar, aunque el botón
-            quede prendido.</div>
+            quede prendido. Si sabés que la habilitó hace poco, tocá <strong>🔄
+            Refrescar</strong>, que aparece al lado: vuelve a leer los puntos de venta de AFIP
+            (tarda de 20 a 40 segundos).</div>
 
         <h3>Paso a paso</h3>
         <ol>
-            <li>Abrí <strong>AFIP ▾ → Consulta Comprobantes</strong> (o escribí
+            <li>Abrí <strong>AFIP ▾ → Consultar Comprobantes emitidos</strong> (o escribí
                 "comprobantes" en el buscador de inicio).</li>
             <li>En <strong>BUSCAR CLIENTES</strong>, elegí el cliente. Se elige uno solo
                 por vez.</li>
@@ -1013,7 +1036,7 @@
                 total</strong>.</li>
             <li>El recuadro <strong>Excel generado</strong>, con <strong>Abrir
                 archivo</strong> y <strong>📁 Mostrar en la carpeta</strong>.</li>
-            <li>Una tabla con cada comprobante: tipo, punto de venta, número, período,
+            <li>Una tabla con cada comprobante: tipo, punto de venta, número, fecha de emisión, período,
                 CUIT y razón social del comprador, y total.</li>
         </ul>
         <figure>
@@ -1423,9 +1446,9 @@
                 Estado, Cliente y Detalle. Se puede buscar por cliente, CUIT o resumen,
                 y filtrar por servicio y por estado (Éxito, Error, Sin deuda,
                 Parcial). Si no aparece lo último, tocá <strong>⟳ Refrescar</strong>. <strong>No
-                registra todo:</strong> Consulta de comprobantes, PDF a Excel y Plantillas
-                Excel no quedan anotados. Y algunos servicios, como Apremios o Datos
-                registrales, se ven en <strong>Todos los servicios</strong> pero no tienen
+                registra todo:</strong> Consultar Comprobantes emitidos, PDF a Excel y Plantillas
+                Excel no quedan anotados. Y algunos servicios, como Apremios o Descargar
+                Datos Registrales, se ven en <strong>Todos los servicios</strong> pero no tienen
                 opción propia en el filtro.</li>
             <li><strong>📄 Abrir logs</strong> (en el botón 📁 de la barra, ver
                 <a href="#instalacion">sección 2</a>): el registro detallado de lo que hizo
@@ -1444,9 +1467,11 @@
     </section>
 
     <!-- Más adelante (no entra en esta primera versión): fichas de cada servicio con el
-         molde "problema → cómo → resultado": facturación, Factura Tipificada, Facturar
-         desde Excel, Declaración Jurada, DDJJ pendientes, DDJJ descargas, Portal IVA,
-         Plan de Pagos, VEP, Tasa Cero, Tablas PDF, Plantillas Excel. -->
+         molde "problema → cómo → resultado": Facturar por período, Facturar con datos
+         del receptor, Facturar desde Excel, Cargar DDJJ de Ingresos Brutos, Consultar
+         DDJJ pendientes, Descargar DDJJ presentadas, Importar Libro IVA, Descargar Libro
+         IVA y DDJJ de IVA, Descargar Planes de Pago, Generar VEP desde CCMA, Descargar
+         VEP, Tasa Cero, Tablas PDF, Plantillas Excel. -->
 
     <footer class="pie">Manual de Escritorio Contable, por Luis Alberto Espinoza.
         © 2026 Luis Alberto Espinoza.

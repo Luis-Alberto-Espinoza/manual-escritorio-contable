@@ -82,6 +82,50 @@ html { scroll-padding-top: 1.5rem; scroll-behavior: smooth; }
 .btn-tips { right: 1.6rem; }   /* más lejos que el ☰ (.8rem): a la derecha está la barra de scroll */
 .btn-indice:hover, .btn-tips:hover { border-color: var(--violeta); }
 
+/* Enlaces útiles: botón debajo de ☰ Índice; abre un cuadro con los links. */
+.enlaces {
+    position: fixed;
+    top: 3.4rem;
+    left: .8rem;
+    z-index: 20;
+}
+.btn-enlaces {
+    padding: .45rem .8rem;
+    font: inherit;
+    font-size: .95rem;
+    color: var(--texto);
+    background: var(--violeta-claro);
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn-enlaces:hover, .btn-enlaces[aria-expanded="true"] { border-color: var(--violeta); }
+.lista-enlaces {
+    position: absolute;
+    top: calc(100% + .4rem);
+    left: 0;
+    width: 20rem;
+    padding: .5rem;
+    background: var(--fondo);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.6);
+}
+.lista-enlaces a {
+    display: block;
+    padding: .45rem .6rem;
+    color: var(--texto);
+    text-decoration: none;
+    border-left: 3px solid var(--borde);
+    border-radius: 0 4px 4px 0;
+}
+.lista-enlaces a + a { margin-top: .3rem; }
+.lista-enlaces a:hover, .lista-enlaces a:focus {
+    background: var(--violeta-claro);
+    border-left-color: var(--violeta);
+}
+.enlace-detalle { display: block; font-size: .8rem; color: var(--gris); }
+
 /* Pantalla grande: columnas que se esconden con su botón (el texto no se mueve). */
 @media (min-width: 1340px) {
     body.sin-indice .lateral-izq { display: none; }
@@ -90,8 +134,8 @@ html { scroll-padding-top: 1.5rem; scroll-behavior: smooth; }
 
 /* Pantalla angosta: los costados no alcanzan → paneles por encima del texto. */
 @media (max-width: 1339px) {
-    .contenido { padding-top: 3.8rem; }   /* que los botones no tapen el título */
-    html { scroll-padding-top: 4rem; }    /* al saltar a una sección, el título queda debajo de los botones */
+    .contenido { padding-top: 6.6rem; }   /* que los botones no tapen el título */
+    html { scroll-padding-top: 6.8rem; }    /* al saltar a una sección, el título queda debajo de los botones */
     .lateral {
         width: 300px;
         transition: transform .2s;
@@ -129,7 +173,7 @@ nav.indice .indice-titulo {
     z-index: 1;
     background: var(--fondo);
     margin: 0 0 .5rem;
-    padding: 4rem 0 .5rem;
+    padding: 6.8rem 0 .5rem;   /* debajo de ☰ Índice y 🔗 enlaces */
     font-size: .8rem;
     letter-spacing: .08em;
     text-transform: uppercase;
@@ -502,7 +546,7 @@ body.con-visor { overflow: hidden; }
         color-scheme: light;
     }
     body { font-size: 12pt; }
-    .lateral, .btn-indice, .btn-tips, .barra-busqueda, .tutoriales, .visor { display: none !important; }
+    .lateral, .btn-indice, .btn-tips, .barra-busqueda, .tutoriales, .enlaces, .visor { display: none !important; }
     .contenido { padding: 0; max-width: none; }
     .pendiente { display: none; }
 }

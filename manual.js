@@ -384,3 +384,22 @@
         if (!e.target.closest('#barraBusqueda')) resultados.hidden = true;
     });
 })();
+
+// Enlaces útiles: el botón debajo de ☰ Índice abre y cierra el cuadro de links.
+(() => {
+    const btn = document.getElementById('btnEnlaces');
+    const lista = document.getElementById('listaEnlaces');
+    if (!btn || !lista) return;
+    const abrir = (si) => {
+        lista.hidden = !si;
+        btn.setAttribute('aria-expanded', String(si));
+    };
+    btn.addEventListener('click', (e) => { e.stopPropagation(); abrir(lista.hidden); });
+    lista.addEventListener('click', () => abrir(false));   // al elegir un link, se cierra
+    document.addEventListener('click', (e) => {
+        if (!lista.hidden && !lista.contains(e.target)) abrir(false);
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lista.hidden) { abrir(false); btn.focus(); }
+    });
+})();
